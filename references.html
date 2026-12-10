@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Referencias · Pensar con IA sin renunciar a pensar</title>
+<link rel="icon" href="assets/images/inst/favicon.png">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+  :root { --ink:#211B3D; --indigo:#352A75; --violet:#70439C; --ivory:#F5F2EB; --aqua:#A6C9C5; --yellow:#F8F36A; --muted:#5d5878; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--ivory); color:var(--ink); font:400 17px/1.6 Inter, system-ui, sans-serif; }
+  header { background:var(--ink); color:var(--ivory); padding:40px 6vw 32px; }
+  header a { color:var(--aqua); }
+  h1 { font:600 clamp(30px,4vw,46px)/1.1 "Source Serif 4", Georgia, serif; margin:10px 0 8px; }
+  h2 { font:600 26px/1.2 "Source Serif 4", Georgia, serif; margin:44px 0 12px; color:var(--indigo); }
+  .kicker { font:600 13px/1 Inter, sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--aqua); }
+  main { max-width:1100px; margin:0 auto; padding:10px 6vw 80px; }
+  .tools { display:flex; flex-wrap:wrap; gap:10px; margin:26px 0 6px; align-items:center; }
+  .tools input { flex:1 1 260px; padding:10px 14px; border:1.5px solid #cfc9dd; border-radius:6px; font:inherit; background:#fff; }
+  .tools button { padding:9px 14px; border-radius:999px; border:1.5px solid var(--indigo); background:#fff; color:var(--indigo); font:600 14px Inter, sans-serif; cursor:pointer; }
+  .tools button[aria-pressed="true"] { background:var(--indigo); color:#fff; }
+  .ref { background:#fff; border-left:5px solid var(--violet); border-radius:6px; padding:16px 20px; margin:12px 0; box-shadow:0 1px 3px rgba(33,27,61,.08); }
+  .ref.complementaria { border-left-color:var(--aqua); }
+  .ref p { margin:6px 0; }
+  .cite { font-family:"Source Serif 4", Georgia, serif; font-size:18px; }
+  .meta { font-size:14.5px; color:var(--muted); }
+  .badge { display:inline-block; font:600 12px/1 Inter, sans-serif; padding:5px 9px; border-radius:999px; margin-right:6px; letter-spacing:.03em; }
+  .b-ok { background:#e3efed; color:#1f4f4a; }
+  .b-part { background:#fbf8c9; color:#5a5410; }
+  .b-pend { background:#f1e6f6; color:#5a2f7d; }
+  .legend { display:flex; flex-wrap:wrap; gap:16px; font-size:14.5px; margin-top:10px; }
+  a { color:var(--violet); }
+  footer { font-size:14px; color:var(--muted); border-top:1px solid #d9d3e6; margin-top:50px; padding-top:18px; }
+  @media print { header { background:none; color:var(--ink); } .tools { display:none; } .ref { box-shadow:none; break-inside:avoid; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">Cátedra Nacional de Ética en Investigación · 10 de diciembre de 2026</div>
+  <h1>Referencias de la conferencia</h1>
+  <p>Pensar con IA sin renunciar a pensar. Ética y práctica pedagógica en la producción académica del estudiante universitario · Liz Karen Herrera Quintero, PhD.</p>
+  <p><a href="index.html">← Volver a la presentación</a></p>
+</header>
+<main>
+  <p>Cada referencia indica <b>qué aporta a la conferencia</b>, <b>en qué diapositiva se usa</b> y su <b>estado de verificación</b> al 10 de diciembre de 2026. Las verificaciones se hicieron con DOI.org, OpenAlex, las páginas de las editoriales cuando fueron accesibles y fuentes secundarias identificadas.</p>
+  <div class="legend">
+    <span><span class="badge b-ok">Verificada</span> metadatos y datos citados contrastados con la fuente o el registro bibliográfico</span>
+    <span><span class="badge b-part">Verificación parcial</span> metadatos verificados; algún dato depende de fuentes secundarias</span>
+    <span><span class="badge b-pend">Por confirmar</span> requiere revisión de la autora</span>
+  </div>
+  <div class="tools">
+    <input type="search" id="q" placeholder="Buscar por autor, tema o diapositiva…" aria-label="Buscar referencias">
+    <button data-f="all" aria-pressed="true">Todas</button>
+    <button data-f="principal" aria-pressed="false">Principales</button>
+    <button data-f="complementaria" aria-pressed="false">Complementarias</button>
+    <button data-f="part" aria-pressed="false">Con pendientes</button>
+  </div>
+
+  <h2>1. Investigación propia y colectiva</h2>
+  <div class="ref principal" data-s="ok"><p class="cite">Herrera-Quintero, L. K., Sánchez-Torres, J. M., Chaparro-Díaz, L., Carreño-Moreno, S. P. y Sánchez-Mendoza, Y. E. (2025). Artificial intelligence in engineering education: Enhancing human capabilities, not replacing them [Editorial]. <i>Ingeniería e Investigación, 45</i>(1). <a href="https://doi.org/10.15446/ing.investig.121430">https://doi.org/10.15446/ing.investig.121430</a></p><p class="meta"><span class="badge b-ok">Verificada</span> Es un <b>editorial</b>, no un artículo de investigación. Aporta las definiciones de CUIDAMOS-IA, REFLEXIONA(MOS)-IA y TEJEMOS-IA. · Diapositivas 16, 18, 26.</p></div>
+  <div class="ref principal" data-s="ok"><p class="cite">Sánchez-Torres, J. M., Chaparro-Díaz, L., Carreño-Moreno, S. P., Sánchez-Mendoza, Y. E. y Herrera-Quintero, L. K. (2026). Directrices institucionales sobre IA en la educación superior latinoamericana: análisis comparativo. <i>Educación y Educadores, 29</i>(2), e2921. <a href="https://doi.org/10.5294/edu.2026.29.2.1">https://doi.org/10.5294/edu.2026.29.2.1</a></p><p class="meta"><span class="badge b-ok">Verificada</span> 22 directrices, cerca de 85 IES, 6 países; énfasis en principios y ausencia de orientación para la extensión. · Diapositiva 16.</p></div>
+  <div class="ref principal" data-s="part"><p class="cite">Herrera Mendoza, A., Veliz Plascencia, B., Sánchez Chablé, E. y Verdejo Pastor, S. (Coords.) (2025). <i>Buenas prácticas en TIC: mujeres en las IES de Iberoamérica</i>. Editorial Universidad de Guadalajara. <a href="https://doi.org/10.32870/9786075818405">https://doi.org/10.32870/9786075818405</a></p><p class="meta"><span class="badge b-part">Verificación parcial</span> Capítulos identificados: Sánchez-Torres y Herrera-Quintero, “IA en la universidad: primeros pasos hacia una guía institucional” (pp. 93–104); Carreño-Moreno y Herrera-Quintero, “Mujeres liderando el aprendizaje en IA” (pp. 212–218). No se identificó una tercera práctica mencionada en octubre. · Diapositiva 16.</p></div>
+  <div class="ref complementaria" data-s="part"><p class="cite">Colectivo viejIAs (2026). <i>viejIAs: potenciar lo humano, no reemplazarlo</i> [sitio web]. <a href="https://lkherreraq.github.io/viejias/">https://lkherreraq.github.io/viejias/</a></p><p class="meta"><span class="badge b-part">Verificación parcial</span> Consultado el 10 dic. 2026. Inconsistencias internas: “300+” frente a “más de 230” docentes; “22 guías de 19 instituciones” frente a “22 directrices de casi 85 IES” del artículo. · Diapositiva 15.</p></div>
+
+  <h2>2. Aprendizaje, metacognición y pensamiento crítico</h2>
+  <div class="ref principal" data-s="part"><p class="cite">Chen, S. y Cheung, A. C. K. (2025). Effect of generative artificial intelligence on university students learning outcomes: A systematic review and meta-analysis. <i>Educational Research Review, 49</i>, 100737. <a href="https://doi.org/10.1016/j.edurev.2025.100737">https://doi.org/10.1016/j.edurev.2025.100737</a></p><p class="meta"><span class="badge b-part">Verificación parcial</span> Metadatos y 57 estudios verificados. Los tamaños de efecto (g = 0,633; 0,58; 0,078 n. s.) provienen de la presentación de octubre y de fuentes secundarias; no se pudo consultar el texto completo (acceso bloqueado), por lo que no se grafican intervalos de confianza. La cifra de 5.389 participantes no fue verificada y no se usa. · Diapositiva 9.</p></div>
+  <div class="ref principal" data-s="ok"><p class="cite">Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö. y Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. <i>PNAS, 122</i>(26), e2422633122. <a href="https://doi.org/10.1073/pnas.2422633122">https://doi.org/10.1073/pnas.2422633122</a></p><p class="meta"><span class="badge b-ok">Verificada</span> Casi 1.000 estudiantes de secundaria en Turquía; +48 % (GPT Base) y +127 % (GPT Tutor) en la práctica; −17 % en el examen sin IA para GPT Base. · Diapositiva 10.</p></div>
+  <div class="ref principal" data-s="ok"><p class="cite">Kestin, G., Miller, K., Klales, A., Milbourne, T. y Ponti, G. (2025). AI tutoring outperforms in-class active learning: An RCT introducing a novel research-based design in an authentic educational setting. <i>Scientific Reports, 15</i>, 17458. <a href="https://doi.org/10.1038/s41598-025-97652-6">https://doi.org/10.1038/s41598-025-97652-6</a></p><p class="meta"><span class="badge b-ok">Verificada</span> n = 194; diseño cruzado; efecto 0,63 (regresión lineal), 0,73–1,3 DE (regresión cuantílica); mediana de 49 minutos. · Diapositiva 10.</p></div>
+  <div class="ref principal" data-s="ok"><p class="cite">Fan, Y., Tang, L., Le, H., Shen, K., Tan, S., Zhao, Y., Shen, Y., Li, X. y Gašević, D. (2025). Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance. <i>British Journal of Educational Technology</i>. <a href="https://doi.org/10.1111/bjet.13544">https://doi.org/10.1111/bjet.13544</a></p><p class="meta"><span class="badge b-ok">Verificada</span> Experimento de laboratorio, n = 117. Publicado en línea en diciembre de 2024 (OpenAlex registra 2024). · Diapositiva 11.</p></div>
+  <div class="ref principal" data-s="ok"><p class="cite">Lee, H.-P., Sarkar, A., Tankelevitch, L., Drosos, I., Rintel, S., Banks, R. y Wilson, N. (2025). The impact of generative AI on critical thinking: Self-reported reductions in cognitive effort and confidence effects from a survey of knowledge workers. <i>CHI ’25</i>. <a href="https://doi.org/10.1145/3706598.3713778">https://doi.org/10.1145/3706598.3713778</a></p><p class="meta"><span class="badge b-ok">Verificada</span> Encuesta a 319 trabajadores del conocimiento, 936 casos. · Diapositiva 11.</p></div>
+  <div class="ref principal" data-s="ok"><p class="cite">Gerlich, M. (2025). AI tools in society: Impacts on cognitive offloading and the future of critical thinking. <i>Societies, 15</i>(1), 6. <a href="https://doi.org/10.3390/soc15010006">https://doi.org/10.3390/soc15010006</a></p><p class="meta"><span class="badge b-ok">Verificada</span> Estudio correlacional, n = 666; no permite inferencias causales. · Diapositiva 11.</p></div>
+  <div class="ref complementaria" data-s="ok"><p class="cite">Risko, E. F. y Gilbert, S. J. (2016). Cognitive offloading. <i>Trends in Cognitive Sciences, 20</i>(9), 676–688. <a href="https://doi.org/10.1016/j.tics.2016.07.002">https://doi.org/10.1016/j.tics.2016.07.002</a></p><p class="meta"><span class="badge b-ok">Verificada</span> Marco conceptual de la descarga cognitiva. · Diapositiva 11.</p></div>
+  <div class="ref complementaria" data-s="ok"><p class="cite">Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. <i>Theory Into Practice, 41</i>(2), 64–70. <a href="https://doi.org/10.1207/s15430421tip4102_2">https://doi.org/10.1207/s15430421tip4102_2</a></p><p class="meta"><span class="badge b-ok">Verificada</span> Ciclo de autorregulación que estructura la ruta de diez decisiones. · Diapositivas 20, 25, 26.</p></div>
+
+  <h2>3. Integridad académica y evaluación</h2>
+  <div class="ref principal" data-s="ok"><p class="cite">Ji, Y. (2026). Academic integrity in the age of generative AI: A scoping review of research on higher education student voices. <i>Journal of Academic Ethics, 24</i>, 78. <a href="https://doi.org/10.1007/s10805-026-09752-1">https://doi.org/10.1007/s10805-026-09752-1</a></p><p class="meta"><span class="badge b-ok">Verificada</span> Revisión de alcance de 38 estudios. · Diapositiva 22.</p></div>
+  <div class="ref principal" data-s="ok"><p class="cite">Crompton, H. y Burke, D. (2026). Higher education assessments in the age of GenAI: A systematic review. <i>International Journal of Educational Technology in Higher Education, 23</i>, 56. <a href="https://doi.org/10.1186/s41239-026-00627-4">https://doi.org/10.1186/s41239-026-00627-4</a></p><p class="meta"><span class="badge b-ok">Verificada</span> 72 estudios, 24 países, 20 disciplinas. · Diapositiva 24.</p></div>
+  <div class="ref principal" data-s="ok"><p class="cite">Sadowski, B. M. y Oliveira, M. (2026). Protecting assessment validity in AI-augmented higher education: A governance framework for responsible integration. <i>Assessment in Education: Principles, Policy &amp; Practice, 33</i>(6), 638–652. <a href="https://doi.org/10.1080/0969594X.2026.2736625">https://doi.org/10.1080/0969594X.2026.2736625</a></p><p class="meta"><span class="badge b-ok">Verificada</span> Estudio de caso único (Eindhoven); d = 0,08 en el examen; r = 0,54. No generalizable. · Diapositiva 24.</p></div>
+  <div class="ref principal" data-s="ok"><p class="cite">Villarroel, V., Bloxham, S., Bruna, D., Bruna, C. y Herrera-Seda, C. (2018). Authentic assessment: Creating a blueprint for course design. <i>Assessment &amp; Evaluation in Higher Education, 43</i>(5), 840–854. <a href="https://doi.org/10.1080/02602938.2017.1412396">https://doi.org/10.1080/02602938.2017.1412396</a></p><p class="meta"><span class="badge b-ok">Verificada</span> Realismo, desafío cognitivo y juicio evaluativo. · Diapositiva 24.</p></div>
+  <div class="ref complementaria" data-s="ok"><p class="cite">Afrin, S., Ahmed, T. y Hasan, M. J. (2026). From prompting to learning: Human-GenAI interaction practices, self-regulated learning, and academic integrity. <i>Computers in Human Behavior Reports, 24</i>, 101358. <a href="https://doi.org/10.1016/j.chbr.2026.101358">https://doi.org/10.1016/j.chbr.2026.101358</a></p><p class="meta"><span class="badge b-ok">Verificada</span> n = 520, Bangladesh, PLS-SEM. Lectura complementaria sobre el diseño de las peticiones. · Diapositiva 13 (notas).</p></div>
+  <div class="ref complementaria" data-s="part"><p class="cite">International Center for Academic Integrity (2021). <i>The Fundamental Values of Academic Integrity</i> (3.ª ed.).</p><p class="meta"><span class="badge b-part">Verificación parcial</span> Seis valores: honestidad, confianza, equidad, respeto, responsabilidad y valentía. El sitio del ICAI rechazó la consulta automatizada (403); se verificó con fuentes secundarias. · Diapositiva 22.</p></div>
+
+  <h2>4. Epistemología, confianza y prospectiva</h2>
+  <div class="ref principal" data-s="ok"><p class="cite">Sperber, D., Clément, F., Heintz, C., Mascaro, O., Mercier, H., Origgi, G. y Wilson, D. (2010). Epistemic vigilance. <i>Mind &amp; Language, 25</i>(4), 359–393. <a href="https://doi.org/10.1111/j.1468-0017.2010.01394.x">https://doi.org/10.1111/j.1468-0017.2010.01394.x</a></p><p class="meta"><span class="badge b-ok">Verificada</span> · Diapositivas 19, 20.</p></div>
+  <div class="ref complementaria" data-s="ok"><p class="cite">Parasuraman, R. y Manzey, D. H. (2010). Complacency and bias in human use of automation: An attentional integration. <i>Human Factors, 52</i>(3), 381–410. <a href="https://doi.org/10.1177/0018720810376055">https://doi.org/10.1177/0018720810376055</a></p><p class="meta"><span class="badge b-ok">Verificada</span> Sesgo de automatización. · Diapositivas 32 (notas) y 33.</p></div>
+  <div class="ref principal" data-s="pend"><p class="cite">Perkins, D. N. (2014). <i>Future Wise: Educating Our Children for a Changing World</i>. Jossey-Bass.</p><p class="meta"><span class="badge b-pend">Por confirmar</span> La cita textual atribuida a Perkins en octubre no se encontró; la diapositiva la presenta como idea parafraseada del libro. · Diapositiva 3.</p></div>
+  <div class="ref complementaria" data-s="ok"><p class="cite">Miller, R. (Ed.) (2018). <i>Transforming the Future: Anticipation in the 21st Century</i>. UNESCO / Routledge.</p><p class="meta"><span class="badge b-ok">Verificada</span> Alfabetización de futuros; base del laboratorio. · Diapositivas 36, 42.</p></div>
+
+  <h2>5. Informes, marcos y casos</h2>
+  <div class="ref principal" data-s="ok"><p class="cite">Stephenson, R. y Armstrong, C. (2026). <i>Student Generative AI Survey 2026</i> (HEPI Report 199). Higher Education Policy Institute.</p><p class="meta"><span class="badge b-ok">Verificada</span> Encuesta Savanta, dic. 2025, n = 1.054: 95 %, 94 %, 48 %. · Diapositiva 4.</p></div>
+  <div class="ref principal" data-s="ok"><p class="cite">GAD3 / Planeta Formación y Universidades (2024). <i>La IA y la empleabilidad del futuro</i> (informe Colombia).</p><p class="meta"><span class="badge b-ok">Verificada</span> n = 801, CAWI, 12–19 abr. 2024, ±3,5 %: 9 de cada 10 lo han usado; 6 de cada 10 a nivel de usuario; 35 % afirma poder crear y aplicar. El “84 % de uso frecuente” de octubre no se encontró y se retiró. · Diapositiva 4.</p></div>
+  <div class="ref principal" data-s="ok"><p class="cite">Miao, F., Shiohira, K. y Lao, N. (2024). <i>AI competency framework for students</i>. UNESCO.</p><p class="meta"><span class="badge b-ok">Verificada</span> Cuatro dimensiones, doce competencias. · Diapositivas 17, 38.</p></div>
+  <div class="ref principal" data-s="ok"><p class="cite">Valentini, A. (2026). <i>AI implementation in higher education in Latin America and the Caribbean</i>. UNESCO IESALC / UNU-IAS. <a href="https://doi.org/10.54674/WP.2026.103">https://doi.org/10.54674/WP.2026.103</a></p><p class="meta"><span class="badge b-ok">Verificada</span> 200 instituciones de 19 países. · Diapositivas 16, 35.</p></div>
+  <div class="ref complementaria" data-s="ok"><p class="cite">Stanford Teaching Commons (s. f.). <i>AI Teaching Guide</i>. CC BY-NC-SA 4.0.</p><p class="meta"><span class="badge b-ok">Verificada</span> · Diapositiva 17.</p></div>
+  <div class="ref complementaria" data-s="pend"><p class="cite">Harvard Derek Bok Center for Teaching and Learning; Universitat de Barcelona — orientaciones sobre IA generativa.</p><p class="meta"><span class="badge b-pend">Por confirmar</span> Las páginas rechazaron la consulta automatizada (403). La diapositiva resume lo presentado el 30 oct. 2026. · Diapositiva 17.</p></div>
+  <div class="ref complementaria" data-s="ok"><p class="cite"><i>Mata v. Avianca, Inc.</i>, No. 22-cv-1461 (PKC) (S.D.N.Y. 22 de junio de 2023).</p><p class="meta"><span class="badge b-ok">Verificada</span> Sanción de 5.000 dólares por citar decisiones inexistentes generadas con ChatGPT. · Diapositiva 35.</p></div>
+  <div class="ref complementaria" data-s="ok"><p class="cite">Corte Constitucional de Colombia (2024). Sentencia T-323 de 2024.</p><p class="meta"><span class="badge b-ok">Verificada</span> Uso de IA en decisiones judiciales; funciones indelegables. · Diapositiva 35.</p></div>
+  <div class="ref complementaria" data-s="ok"><p class="cite">Noticias Caracol (9 de diciembre de 2026). Universidad Nacional sufre ciberataque de gran magnitud. · Minuto30 (9 de diciembre de 2026).</p><p class="meta"><span class="badge b-ok">Verificada</span> Ningún medio atribuye el ataque a IA. No se encontró el comunicado oficial en los sitios de la UNAL (sin conexión el 10 dic.). · Diapositiva 6.</p></div>
+  <div class="ref complementaria" data-s="part"><p class="cite">Estrategia Institucional de Transformación Digital, Universidad Nacional de Colombia 2030 (2021).</p><p class="meta"><span class="badge b-part">Verificación parcial</span> En octubre se mencionó “2034”; probablemente corresponde al Plan Estratégico Institucional (PLEI 2034). · Diapositiva 30.</p></div>
+
+  <footer>
+    Verificación realizada el 10 de diciembre de 2026. Esta página no usa servicios externos ni recopila datos. · <a href="index.html">Volver a la presentación</a>
+  </footer>
+</main>
+<script>
+(() => {
+  const q = document.getElementById('q'); let f = 'all';
+  const refs = [...document.querySelectorAll('.ref')];
+  const apply = () => {
+    const t = q.value.trim().toLowerCase();
+    refs.forEach(r => {
+      const okF = f === 'all' || r.classList.contains(f) || (f === 'part' && r.dataset.s !== 'ok');
+      r.hidden = !(okF && (!t || r.textContent.toLowerCase().includes(t)));
+    });
+  };
+  q.addEventListener('input', apply);
+  document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', () => {
+    f = b.dataset.f; document.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', x === b)); apply();
+  }));
+})();
+</script>
+</body>
+</html>
