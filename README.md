@@ -12,7 +12,6 @@ Publicada en: `https://lkherreraq.github.io/etica-produccion-academica-2026/`
 |---|---|
 | `index.html` | Presentación: 40 diapositivas principales (5 perspectivas, apertura y cierre) y 5 anexos |
 | `references.html` | Bibliografía interactiva con estado de verificación, buscador y filtros |
-| `guion.md` | Guion oral completo, generado a partir de las notas de cada diapositiva |
 | `recursos-visuales.md` | Inventario de imágenes, origen, licencia y autorizaciones pendientes |
 | `assets/` | CSS, JavaScript, tipografías, imágenes y los videos locales de Nacho y de NEXO-IA |
 
